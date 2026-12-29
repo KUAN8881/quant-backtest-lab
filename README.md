@@ -6,6 +6,10 @@ A small, honest backtesting lab for trend-following strategies. The point is not
 
 Built by a CUHK IFAA (Insurance, Financial and Actuarial Analysis) student learning quantitative finance by doing.
 
+![BTC equity curve](assets/equity-curve.svg)
+
+Real-data run (BTC/USD daily, costs included): see [docs/real-data-results.md](docs/real-data-results.md). What was tried and rejected, and why: [docs/decisions.md](docs/decisions.md).
+
 ## Principles
 
 1. **Costs are part of the strategy.** Every backtest charges a per-trade cost. A strategy that only works at zero cost does not work.
