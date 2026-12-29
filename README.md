@@ -1,5 +1,7 @@
 # Quant Backtest Lab
 
+[![tests](https://github.com/KUAN8881/quant-backtest-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/KUAN8881/quant-backtest-lab/actions/workflows/tests.yml)
+
 A small, honest backtesting lab for trend-following strategies. The point is not to find a magic strategy — it is to test claims properly: transaction costs included, drawdown reported next to returns, and out-of-sample periods kept separate from the period used to pick parameters.
 
 Built by a CUHK IFAA (Insurance, Financial and Actuarial Analysis) student learning quantitative finance by doing.
